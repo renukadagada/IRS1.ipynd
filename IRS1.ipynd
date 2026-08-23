@@ -19,3 +19,17 @@ print(tfidf_matrix.toarray())
 similarity = cosine_similarity(tfidf_matrix[0:1], tfidf_matrix[1:2])
 
 print("\nCosine Similarity:", similarity[0][0])
+
+
+output: 
+Words:
+['analysis' 'data' 'learning' 'machine' 'method' 'techniques' 'using']
+
+TF-IDF Matrix:
+[[0.4090901  0.4090901  0.4090901  0.4090901  0.57496187 0.
+  0.        ]
+ [0.35464863 0.35464863 0.35464863 0.35464863 0.         0.49844628
+  0.49844628]]
+
+Cosine Similarity: 0.5803329846765686
+
